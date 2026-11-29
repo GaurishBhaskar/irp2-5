@@ -1,14 +1,14 @@
-# IRP 2481187 – Python Programming Assignment
+# IRP2-5 – Python Programming Assignment
 
 ## Student Information
-- **GitHub Username:** Shivansee987
-- **Repository:** irp-2481187
+- **GitHub Username:** Gaurish Bhaskar 
+- **Repository:** irp2-5
 - **Working Branch:** dev
 
 ## Project Structure
 
 ```text
-irp-2481187/
+irp2-5/
 │
 ├── problems/
 │   └── p1_reverse_words.py
@@ -32,15 +32,14 @@ Run:# IRP 2481187 - Python Programming Assignment
 
 ## Student Information
 
-- **Name:** Shivansee
-- **Roll Number:** 2481187
-- **GitHub Username:** Shivansee987
-- **Repository:** irp-2481187
+- **Name:** Gaurish 
+- **Roll Number:** 2481255
+- **GitHub Username:** GaurishBhaskar
 
 ## Project Structure
 
 ```text
-irp-2481187/
+irp2-5/
 ├── problems/
 │   ├── p1_reverse_words.py
 │   ├── p2_binary_search.py
